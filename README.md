@@ -4,7 +4,7 @@ Downloads for the Malta Cyber Series Community Caster HUD, a broadcast overlay f
 
 ## Install
 
-1. Download `MCS Community Caster HUD.exe` from the [latest release](https://github.com/JakeyBoyPro/mcs-community-caster-HUD-releases/releases/latest).
+1. Download `MCS-Community-Caster-HUD.exe` from the [latest release](https://github.com/JakeyBoyPro/mcs-community-caster-HUD-releases/releases/latest).
 2. Run it on your streaming PC and keep its window open while you stream. The control page opens in your browser.
 3. Add the overlay URLs shown on the control page to OBS as 1920 x 1080 browser sources.
 
